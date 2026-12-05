@@ -1,0 +1,8 @@
+[project]
+name = "numpy-tutorial"
+version = "0.1.0"
+description = "100 個由淺入深的 NumPy 學習範例，使用 uv 進行管理"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+]
